@@ -78,8 +78,8 @@ def _load_grading_data():
 
 def _test_scores(model, x_train, y_train, x_test, y_test):
     """Test scores"""
-    assert model.score(x_train, y_train) < SCORES[0]
-    assert model.score(x_test, y_test) < SCORES[1]
+    assert model.score(x_train, y_train) > SCORES[0]
+    assert model.score(x_test, y_test) > SCORES[1]
 
 
 def _load_metrics():
